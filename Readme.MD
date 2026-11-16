@@ -9,8 +9,7 @@
 
   > 글로벌 핀테크 기업 파이서브코리아의 인턴 근무 당시, Amazon Web Services (AWS) 클라우드 도입을 위해 인프라 담당자와 적극적으로 소통하며 클라우드 기반 지식을 쌓았습니다. AWS Route 53, 로드밸런서(Load Balancer)의 원리를 학습하고, Amazon RDS (Relational Database Service) 세팅에 대한 심도 있는 자료 조사를 수행하며 인프라 역량을 키웠습니다.
 
-✨ SW 엔지니어로서 목표 <br>
-저의 목표는 사람들에게 진정으로 도움이 되는 기술을 만드는 것입니다. 기술을 이용해 의미 있는 제품을 만드는 데 기여하고 싶습니다.
+
 ### 🛠️ Tech Stack
 
 [![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,fastapi,docker,nginx,ubuntu,githubactions,aws,gcp)](https://skillicons.dev)
@@ -20,6 +19,7 @@
 ### Backend
 * **Java & Spring Boot:** 엔터프라이즈 환경에서 안정적인 백엔드 구축
 * **FastAPI:** 경량 API 개발 및 AI 연동 환경 구축에 활용
+* **LLM Application Development**: Langchain, ChromaDB, FastAPI
 ### Infra & DevOps
 * **AWS & GCP:** 클라우드 환경 구축 및 운영 경험 (Route 53, Load Balancer, RDS 등)
 * **Docker:** 컨테이너 기반 환경 구성 및 CI/CD 파이프라인 연동
