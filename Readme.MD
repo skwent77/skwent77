@@ -70,9 +70,7 @@
 시간 순서가 아닌, 해당 프로젝트의 중요도 순서로 적었습니다. 
 1. 2021.11 SKT AI fellowship 3기 6번 기업 과제 
  Vehicle Type Classification 사내 CCTV Car image에 적용 -> 장려상 -> 상금:100만원  
- 최종 결과 보고 in DEVOCEAN    
-- [SKT 기술 블로그에 본인이 작성한 글](https://devocean.sk.com/blog/techBoardDetail.do?ID=163334)    
-- [SKT 기술 블로그에 팀원이 작성한 최종 결과 글](https://devocean.sk.com/search/techBoardDetail.do?ID=163494&query=%EB%96%A1%EC%9E%8E&searchData=AI+Fellowship&page=&subIndex=&idList=%5B163494%2C+163356%2C+163334%2C+163230%2C+163205%5D#none)
+
 
 [깃허브 레포지토리](https://github.com/CUAI-CAU/Self-supervised-Learning-Research)  
 
